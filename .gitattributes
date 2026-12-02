@@ -83,3 +83,6 @@
 *.[dD][yY][lL][iI][bB] filter=lfs diff=lfs merge=lfs -text
 *.[eE][xX][eE] filter=lfs diff=lfs merge=lfs -text
 *.[pP][yY][dD] filter=lfs diff=lfs merge=lfs -text
+
+# Preserve the Game Animation Sample install manifest's file hashes.
+/Plugins/GameAnimationSample/** -text
